@@ -64,7 +64,6 @@ I'm a **Systems Engineering** student at **Universidad Nacional del Altiplano (U
 **Currently Public**
 
 - [`tienda-virtual-flask`](https://github.com/thelimmp/tienda-virtual-flask) — Full-featured e-commerce web app built with Flask & SQLite featuring Admin/Client RBAC, real-time stock, AJAX cart, dark mode, and pytest CI.
-- [`mvc-flask-app`](https://github.com/thelimmp/mvc-flask-app) — Product management web app in Python/Flask structured with the MVC pattern.
 - [`problema-transporte-heuristica`](https://github.com/thelimmp/problema-transporte-heuristica) — C++ average-penalty heuristic for solving the Transportation Problem.
 
 > *More projects covering ML phishing analytics, BiLSTM QR detection, NLP chatbots, Android on-device ML, cryptography/MFA, and Python simulations with tests are currently being cleaned up and published here.*
