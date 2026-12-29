@@ -77,9 +77,10 @@ I'm a **Systems Engineering** student at **Universidad Nacional del Altiplano (U
 - [`chatbot-unap`](https://github.com/thelimmp/chatbot-unap) — Semantic institutional assistant (Python, Streamlit, BETO + Sentence-BERT, TF-IDF+MLP fallback, Plotly) over 42 verified docs with anti-hallucination guardrail, dark/light & CPU/GPU toggles, CLI, Release `v1.0.0` weights (419 MB), Docker, 16 pytest tests & CI.
 - [`qr-sentinel`](https://github.com/thelimmp/qr-sentinel) — On-device Android QR phishing (*quishing*) detector (Kotlin, CameraX, offline ML Kit QR, character-level BiLSTM 647 KB LiteRT/TFLite, ROC-AUC 0.9993) with Python–Kotlin parity check, explainable heuristics, 13 JUnit tests, CI & Release `v1.0.0` APK.
 - [`drowsiness-detector-android`](https://github.com/thelimmp/drowsiness-detector-android) — Real-time on-device Android drowsiness detector (Kotlin, CameraX, ML Kit Face Detection, INT8 quantized CNN 37.6 KB LiteRT/TFLite, 94.18% acc) with 3s sliding-window hysteresis alarm, 9 JUnit tests, CI & Release `v1.0.0` APK.
+- [`electric-field-simulator`](https://github.com/thelimmp/electric-field-simulator) — Real-time 2D & 3D OpenGL Electric Field & Electrostatic Potential Simulator (Python, PySide6, PyQtGraph, PyOpenGL, NumPy) with vectorized RK4 field lines, Fibonacci 3D seeds, animated flow, 3D potential relief, 16 pytest tests & CI.
 - [`castle-hero-2`](https://github.com/thelimmp/castle-hero-2) — 2D action-platformer game built in Godot Engine 3.4 (GDScript) with 3 heroes, 2 levels, boss fight, and Android APK release.
 
-> *More projects covering ML phishing analytics, BiLSTM QR detection, NLP chatbots, Android on-device ML, cryptography/MFA, and Python simulations with tests are currently being cleaned up and published here.*
+> *All 16 repositories above include clean documentation, reproducible setups, and automated CI or release artifacts.*
 
 ---
 
