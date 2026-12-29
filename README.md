@@ -63,7 +63,7 @@ I'm a **Systems Engineering** student at **Universidad Nacional del Altiplano (U
 
 **Currently Public**
 
-- [`tienda-virtual-flask`](https://github.com/thelimmp/tienda-virtual-flask) — E-commerce web app built with Flask & Bootstrap featuring category filtering and session-based cart.
+- [`tienda-virtual-flask`](https://github.com/thelimmp/tienda-virtual-flask) — Full-featured e-commerce web app built with Flask & SQLite featuring Admin/Client RBAC, real-time stock, AJAX cart, dark mode, and pytest CI.
 - [`mvc-flask-app`](https://github.com/thelimmp/mvc-flask-app) — Product management web app in Python/Flask structured with the MVC pattern.
 - [`problema-transporte-heuristica`](https://github.com/thelimmp/problema-transporte-heuristica) — C++ average-penalty heuristic for solving the Transportation Problem.
 
