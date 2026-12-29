@@ -69,6 +69,7 @@ I'm a **Systems Engineering** student at **Universidad Nacional del Altiplano (U
 - [`mini-compilador-cpp`](https://github.com/thelimmp/mini-compilador-cpp) — 5-phase C++17 compiler, AST optimizer (constant folding & dead-code elimination), interpreter, and C++17 transpiler with 23 tests and CI.
 - [`php-to-cpp-transpiler`](https://github.com/thelimmp/php-to-cpp-transpiler) — 5-phase PHP-to-C++17 transpiler, AST optimizer, and direct interpreter with static type inference, scope hoisting, 34 tests, and CI.
 - [`docker-task-manager`](https://github.com/thelimmp/docker-task-manager) — Containerized 3-tier Task Manager (React 18 + Vite, Nginx reverse proxy, Node.js/Express, MongoDB 7) with Docker Compose healthchecks, 13 API tests, and CI.
+- [`realtime-social-network`](https://github.com/thelimmp/realtime-social-network) — Real-time social network (React 18 + Vite, Express, Socket.IO, JWT auth, MongoDB 7, Docker Compose) with live feed, likes/comments, persisted general & 1-on-1 chat, friends, and CI.
 - [`castle-hero-2`](https://github.com/thelimmp/castle-hero-2) — 2D action-platformer game built in Godot Engine 3.4 (GDScript) with 3 heroes, 2 levels, boss fight, and Android APK release.
 
 > *More projects covering ML phishing analytics, BiLSTM QR detection, NLP chatbots, Android on-device ML, cryptography/MFA, and Python simulations with tests are currently being cleaned up and published here.*
