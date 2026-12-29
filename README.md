@@ -67,6 +67,7 @@ I'm a **Systems Engineering** student at **Universidad Nacional del Altiplano (U
 - [`problema-transporte-heuristica`](https://github.com/thelimmp/problema-transporte-heuristica) — C++17 Transportation Problem solver & benchmark with custom reduced-cost heuristic (v3), Vogel/NW/Least-Cost comparison, exact MODI optimizer, 49 tests, and CI.
 - [`cpu-scheduling-simulator`](https://github.com/thelimmp/cpu-scheduling-simulator) — Interactive OS CPU Scheduling Simulator (Python, Tkinter + Matplotlib) comparing 6 algorithms with Swimlane Gantt, live step-by-step narrator, CLI, and pytest CI.
 - [`mini-compilador-cpp`](https://github.com/thelimmp/mini-compilador-cpp) — 5-phase C++17 compiler, AST optimizer (constant folding & dead-code elimination), interpreter, and C++17 transpiler with 23 tests and CI.
+- [`php-to-cpp-transpiler`](https://github.com/thelimmp/php-to-cpp-transpiler) — 5-phase PHP-to-C++17 transpiler, AST optimizer, and direct interpreter with static type inference, scope hoisting, 34 tests, and CI.
 - [`castle-hero-2`](https://github.com/thelimmp/castle-hero-2) — 2D action-platformer game built in Godot Engine 3.4 (GDScript) with 3 heroes, 2 levels, boss fight, and Android APK release.
 
 > *More projects covering ML phishing analytics, BiLSTM QR detection, NLP chatbots, Android on-device ML, cryptography/MFA, and Python simulations with tests are currently being cleaned up and published here.*
